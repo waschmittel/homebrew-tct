@@ -1,23 +1,23 @@
 class Tct < Formula
   desc "Terminal Card Tracker - a keyboard-driven TUI Trello clone"
   homepage "https://github.com/waschmittel/tct"
-  version "1.12.0"
+  version "1.13.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/waschmittel/tct/releases/download/v1.12.0/tct-1.12.0-macos-aarch64"
-      sha256 "7d15e6802d4cfbf4e83555fe65dcf26df3ba1e6d66412fa3d604d20615695e8f"
+      url "https://github.com/waschmittel/tct/releases/download/v1.13.0/tct-1.13.0-macos-aarch64"
+      sha256 "d563965b469c93e3c0fe921d627158a0a8a972c473791d4d0ed111c8a57606b0"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/waschmittel/tct/releases/download/v1.12.0/tct-1.12.0-linux-amd64"
-      sha256 "5e0c09b273fbea77e441b66aee4231c1a823e4692728eed75a3ebbd20e939134"
+      url "https://github.com/waschmittel/tct/releases/download/v1.13.0/tct-1.13.0-linux-amd64"
+      sha256 "3673a21cb2e97b742260e9a35d37def6f9eb153054db0c685a4cfb8644fb51be"
     end
     on_arm do
-      url "https://github.com/waschmittel/tct/releases/download/v1.12.0/tct-1.12.0-linux-arm64"
-      sha256 "cf4ed653aa575bda518a0057e56fb4de6fc5b321a75e35c2f277d3385e2886b5"
+      url "https://github.com/waschmittel/tct/releases/download/v1.13.0/tct-1.13.0-linux-arm64"
+      sha256 "f8804fbcfb85d85c2baaf29ffbd3c8517261186d42067c4913a1be3453e3eff4"
     end
   end
 
